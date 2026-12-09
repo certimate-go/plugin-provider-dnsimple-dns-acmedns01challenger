@@ -1,0 +1,6 @@
+{
+  "plugin.dnsimple-dns.name": "DNSimple",
+  "plugin.dnsimple-dns.description": "通过 DNSimple 完成 ACME DNS-01 验证。",
+  "plugin.dnsimple-dns.access.oauthToken": "OAUTH 令牌",
+  "plugin.dnsimple-dns.config.baseUrl": "基础 URL"
+}

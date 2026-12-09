@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "dnsimple-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "oauthToken",
+        "valueType": "secret",
+        "labelKey": "plugin.dnsimple-dns.access.oauthToken",
+        "secret": true
+      }
+    ]
+  }
+}

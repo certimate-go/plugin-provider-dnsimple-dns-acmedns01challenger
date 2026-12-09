@@ -1,0 +1,6 @@
+{
+  "plugin.dnsimple-dns.name": "DNSimple",
+  "plugin.dnsimple-dns.description": "ACME DNS-01 via DNSimple.",
+  "plugin.dnsimple-dns.access.oauthToken": "OAuth token",
+  "plugin.dnsimple-dns.config.baseUrl": "API endpoint URL"
+}

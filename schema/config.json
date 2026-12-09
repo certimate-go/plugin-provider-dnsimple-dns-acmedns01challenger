@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "dnsimple-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "baseUrl",
+        "valueType": "text",
+        "labelKey": "plugin.dnsimple-dns.config.baseUrl",
+        "inputType": "url"
+      }
+    ]
+  }
+}
